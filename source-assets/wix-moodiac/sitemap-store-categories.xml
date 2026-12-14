@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" generatedBy="WIX">
+<url>
+<loc>https://moodiac.wixsite.com/moodiac/category/services</loc>
+<lastmod>2026-07-22</lastmod>
+</url>
+<url>
+<loc>https://moodiac.wixsite.com/moodiac/category/modern-web-design</loc>
+<lastmod>2026-07-22</lastmod>
+</url>
+<url>
+<loc>https://moodiac.wixsite.com/moodiac/category/food</loc>
+<lastmod>2026-07-22</lastmod>
+<image:image>
+<image:loc>https://static.wixstatic.com/media/e0dcdd_bb6f47b81b204ca49c0042bd942a210c~mv2.png/v1/fit/w_1024,h_1024,q_90/file.png</image:loc>
+</image:image>
+</url>
+<url>
+<loc>https://moodiac.wixsite.com/moodiac/category/ai-content-creation</loc>
+<lastmod>2026-07-22</lastmod>
+</url>
+<url>
+<loc>https://moodiac.wixsite.com/moodiac/category/all-products</loc>
+<lastmod>2026-07-22</lastmod>
+<image:image>
+<image:loc>https://static.wixstatic.com/media/22e53e_ef2ebbf33af24b7fba34e44589f3dc38~mv2.jpg/v1/fit/w_5000,h_3652,q_90/file.jpg</image:loc>
+</image:image>
+</url>
+<url>
+<loc>https://moodiac.wixsite.com/moodiac/category/brand-identity</loc>
+<lastmod>2026-07-22</lastmod>
+</url>
+</urlset>
