@@ -8,9 +8,17 @@ import { Toolbox } from '../components/toolbox';
 import { DomIntelTeaser } from './dom-intel';
 import { AiServices } from '../components/ai-services';
 import { runableEquation, runableFaqs, runableJobs, runablePlans, runableStack } from '../lib/runable';
+import { socialPath } from '../lib/social-route';
+
+const socialCopy = {
+  en: ['Plan, review, and hand off social content.', 'Open Moodiac Social'],
+  de: ['Social-Media-Inhalte planen, prüfen und übergeben.', 'Moodiac Social öffnen'],
+  el: ['Σχεδίασε, έλεγξε και παρέδωσε περιεχόμενο για τα social media.', 'Άνοιξε το Moodiac Social'],
+} as const;
 
 export default function AiToolkit() {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
+  const [socialSummary, socialAction] = socialCopy[language];
   const [open, setOpen] = useState<number | null>(null);
   return (
     <div className="runable-page">
@@ -30,6 +38,16 @@ export default function AiToolkit() {
           <b className="runable-zero">$0</b>
           <span>{t('to start. 1,500 credits every day.')}</span>
           <RunableQr compact />
+        </div>
+      </section>
+
+      <section className="container mb-4" aria-labelledby="moodiac-social-teaser-title">
+        <div className="dom-intel-teaser">
+          <div>
+            <h2 id="moodiac-social-teaser-title">Moodiac Social<span aria-hidden="true">.</span></h2>
+            <p>{socialSummary}</p>
+          </div>
+          <a className="text-link" href={socialPath}>{socialAction}<ArrowUpRight aria-hidden="true" size={16} /></a>
         </div>
       </section>
 
